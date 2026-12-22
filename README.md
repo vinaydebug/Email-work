@@ -2,12 +2,6 @@
 
 A professional collection of responsive HTML email templates designed for various industries and use cases. Each template demonstrates best practices in email design, including responsive layouts, dark mode support, and client-specific compatibility.
 
-Project	Live Demo
-Jetwala Experience	View Live Demo
-Momentum Fitness Co.	View Live Demo
-Wanderlust Travel Co.	View Live Demo
-Bean There Coffee Co.	View Live Demo
-
 <img width="2400" height="2464" alt="email_designs_collage" src="https://github.com/user-attachments/assets/5817cd97-e9ad-4174-81c3-a74c8cdea1b1" />
 
 
@@ -24,6 +18,9 @@ This repository showcases a variety of professionally crafted HTML email templat
 ## 🎯 Template Collection
 
 ### 1. **Jetwala Experience** (`Sample email 1/`)
+
+🔗 Live Preview: https://email-work.vercel.app/
+
 A sophisticated aviation/experience company newsletter featuring:
 - **Dark mode support** with automatic color scheme detection
 - **Responsive layout** that adapts to various screen sizes
@@ -35,6 +32,9 @@ A sophisticated aviation/experience company newsletter featuring:
 - **Advanced CSS techniques** including VML for Outlook compatibility
 
 ### 2. **Momentum Fitness Co.** (`Sample email 2/`)
+
+🔗 Live Preview: https://email-work-rwpo.vercel.app/
+
 A fitness center engagement email featuring:
 - **Clean, motivating design** with energetic color accents
 - **Personalized messaging** based on user activity
@@ -46,6 +46,9 @@ A fitness center engagement email featuring:
 - **Interactive elements** including hover states on buttons
 
 ### 3. **Wanderlust Travel Co.** (`Sample email 3/`)
+
+🔗 Live Preview: https://wanderlust-three-henna.vercel.app/
+
 A personalized travel recommendation email featuring:
 - **Dynamic content fields** (marked with `@data-field` attributes)
 - **Personalized greeting** with customer name
@@ -58,6 +61,9 @@ A personalized travel recommendation email featuring:
 - **External JavaScript** for enhanced functionality (`travel-template.js`)
 
 ### 4. **Bean There Coffee Co.** (`Sample email 4/`)
+
+🔗 Live Preview: https://be-there-coffee.vercel.app/
+
 A customer loyalty/yearly wrap-up email featuring:
 - **Year-in-review format** with personalized statistics
 - **Brand-focused design** with custom typography (DM Sans, Syne)
