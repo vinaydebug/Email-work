@@ -2,10 +2,11 @@
 
 A professional collection of responsive HTML email templates designed for various industries and use cases. Each template demonstrates best practices in email design, including responsive layouts, dark mode support, and client-specific compatibility.
 
-https://email-work.vercel.app/
-https://wanderlust-three-henna.vercel.app/
-https://be-there-coffee.vercel.app/
-https://email-work-rwpo.vercel.app/
+Project	Live Demo
+Jetwala Experience	View Live Demo
+Momentum Fitness Co.	View Live Demo
+Wanderlust Travel Co.	View Live Demo
+Bean There Coffee Co.	View Live Demo
 
 <img width="2400" height="2464" alt="email_designs_collage" src="https://github.com/user-attachments/assets/5817cd97-e9ad-4174-81c3-a74c8cdea1b1" />
 
